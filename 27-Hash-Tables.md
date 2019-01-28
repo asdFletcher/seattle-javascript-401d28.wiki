@@ -33,6 +33,7 @@ When collisions occur, which is apparently impossible to avoid, linked lists are
 
 More reading here: 
 https://www.hackerearth.com/practice/data-structures/hash-tables/basics-of-hash-tables/tutorial/
+
 And here: 
 https://en.wikipedia.org/wiki/Hash_table
 
