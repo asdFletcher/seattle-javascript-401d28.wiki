@@ -31,5 +31,8 @@ Deletion: Average case: O(1) Worst case: O(n)
 
 When collisions occur, which is apparently impossible to avoid, linked lists are generated at the indexes with duplicate hash values. This linked list can then be iterated in O(n) time, where n is the length of the list.
 
-
+More reading here: 
+https://www.hackerearth.com/practice/data-structures/hash-tables/basics-of-hash-tables/tutorial/
+And here: 
+https://en.wikipedia.org/wiki/Hash_table
 
