@@ -98,3 +98,7 @@ The `reducer` is essentially a global event listener that decides how to process
 
 ... to be continued ...
 
+Further reading:
+https://medium.freecodecamp.org/understanding-redux-the-worlds-easiest-guide-to-beginning-redux-c695f45546f6
+https://medium.com/netscape/testing-a-react-redux-app-using-jest-and-enzyme-b349324803a9
+https://medium.com/@netxm/testing-redux-reducers-with-jest-6653abbfe3e1
